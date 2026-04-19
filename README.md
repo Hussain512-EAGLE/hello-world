@@ -1,1 +1,1 @@
-# Hi, this is my first GitHub project!
+# Learning Git is kinda difficult 
